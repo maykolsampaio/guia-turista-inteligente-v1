@@ -9,7 +9,7 @@ Aplicação web desenvolvida com o microframework **Flask** e Python moderno par
 ### 1. Clonar o Repositório
 
 ```bash
-git clone https://github.com/InstrutorExemplo/guia-turista-inteligente-v1.git
+git clone https://github.com/maykolsampaio/guia-turista-inteligente-v1.git
 cd guia-turista-inteligente-v1
 ```
 
